@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Meteo AI</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="weather-panel">
+        <div>
+          <p class="eyebrow">Fetch API + meteo</p>
+          <h1>Meteo AI</h1>
+        </div>
+
+        <form id="searchForm" class="search">
+          <label for="cityInput">Citta</label>
+          <div class="search-row">
+            <input
+              id="cityInput"
+              type="text"
+              placeholder="Es. Roma, Milano, Napoli"
+              autocomplete="off"
+              required
+            />
+            <button type="submit">Cerca</button>
+          </div>
+        </form>
+
+        <p id="statusMessage" class="status" aria-live="polite"></p>
+
+        <section id="weatherResult" class="weather-result hidden">
+          <div class="current-weather">
+            <div>
+              <p id="cityName" class="city"></p>
+              <p id="weatherDescription" class="description"></p>
+            </div>
+            <p id="temperature" class="temperature"></p>
+          </div>
+
+          <div class="details-grid">
+            <article>
+              <span>Percepita</span>
+              <strong id="feelsLike"></strong>
+            </article>
+            <article>
+              <span>Umidita</span>
+              <strong id="humidity"></strong>
+            </article>
+            <article>
+              <span>Vento</span>
+              <strong id="wind"></strong>
+            </article>
+            <article>
+              <span>Pioggia</span>
+              <strong id="rain"></strong>
+            </article>
+          </div>
+        </section>
+      </section>
+
+      <aside id="aiBox" class="ai-box hidden">
+        <p class="eyebrow">Analisi IA</p>
+        <h2>Consiglio intelligente</h2>
+        <p id="aiSuggestion"></p>
+      </aside>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
